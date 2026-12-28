@@ -5,6 +5,7 @@
   },
   "nav": {
     "maisons": "Casas modulares",
+    "containers": "Containers",
     "bureaux": "Escritórios profissionais",
     "piscines": "Piscinas",
     "terrains": "Terrenos",
@@ -45,6 +46,8 @@
     "pathMaisonsText": "Do T0 ao T4 — 13 a 100 m², desde 920 € HT / m².",
     "pathBureaux": "Escritórios profissionais",
     "pathBureauxText": "Espaços de trabalho e sanitários modulares para empresas.",
+    "pathContainers": "Containers",
+    "pathContainersText": "Container Home, Studio e Office — desde 25 000 € TTC.",
     "pathPiscines": "Piscinas",
     "pathPiscinesText": "Sofa Pool 2,90 × 2,90 m — relaxamento de topo em terraço ou rooftop.",
     "pathCta": "Descobrir"
@@ -454,6 +457,7 @@
     "selectPlaceholder": "Selecionar…",
     "surMesure": "Sob medida",
     "poolGroupLabel": "Piscina",
+    "containerGroupLabel": "Containers",
     "formMessage": "Mensagem",
     "messagePlaceholder": "Descreva o seu projeto…",
     "submitting": "A enviar…",
@@ -497,6 +501,26 @@
     "specsEyebrow": "Características",
     "specsTitle": "Ficha técnica",
     "optionsLabel": "Opções"
+  },
+  "containers": {
+    "eyebrow": "Coleção Containers",
+    "title": "Containers Home, Studio e Office",
+    "intro": "Três universos contentor: casa de 40 pés, estúdios compactos ou expansíveis, e escritório de 40 pés. Preços TTC, fotografias reais e instalação no seu terreno.",
+    "categoryEyebrow": "Categoria",
+    "priceTtc": "{price} € TTC",
+    "seeModel": "Ver o modelo",
+    "ctaEyebrow": "Modulia Containers",
+    "ctaTitle": "Um contentor pronto a instalar no seu terreno",
+    "ctaText": "Diga-nos o modelo e o uso. Preparamos uma proposta TTC adaptada ao seu projeto.",
+    "ctaDevis": "Pedir orçamento",
+    "backToCatalog": "Todos os containers",
+    "specsEyebrow": "Características",
+    "specsTitle": "Ficha técnica",
+    "featuresEyebrow": "Equipamentos",
+    "featuresTitle": "Pontos-chave",
+    "idealEyebrow": "Usos",
+    "idealTitle": "Ideal para",
+    "notFound": "Container não encontrado"
   },
   "terrains": {
     "eyebrow": "Terrenos",

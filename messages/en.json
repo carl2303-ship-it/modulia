@@ -5,6 +5,7 @@
   },
   "nav": {
     "maisons": "Modular homes",
+    "containers": "Containers",
     "bureaux": "Professional offices",
     "piscines": "Pools",
     "terrains": "Land plots",
@@ -45,6 +46,8 @@
     "pathMaisonsText": "T0 to T4 — 13 to 100 m², from €920 excl. VAT / m².",
     "pathBureaux": "Professional offices",
     "pathBureauxText": "Modular workspaces and sanitary units for businesses.",
+    "pathContainers": "Containers",
+    "pathContainersText": "Container Home, Studio and Office — from €25,000 incl. VAT.",
     "pathPiscines": "Pools",
     "pathPiscinesText": "Sofa Pool 2.90 × 2.90 m — high-end relaxation on terrace or rooftop.",
     "pathCta": "Discover"
@@ -454,6 +457,7 @@
     "selectPlaceholder": "Select…",
     "surMesure": "Bespoke",
     "poolGroupLabel": "Pool",
+    "containerGroupLabel": "Containers",
     "formMessage": "Message",
     "messagePlaceholder": "Describe your project…",
     "submitting": "Sending…",
@@ -497,6 +501,26 @@
     "specsEyebrow": "Specifications",
     "specsTitle": "Technical sheet",
     "optionsLabel": "Options"
+  },
+  "containers": {
+    "eyebrow": "Container collection",
+    "title": "Container Home, Studio and Office",
+    "intro": "Three container worlds: a 40 ft home, compact or expandable studios, and a 40 ft office. Prices include VAT, with real photos and installation on your plot.",
+    "categoryEyebrow": "Category",
+    "priceTtc": "€{price} incl. VAT",
+    "seeModel": "View model",
+    "ctaEyebrow": "Modulia Containers",
+    "ctaTitle": "A container ready to place on your plot",
+    "ctaText": "Tell us the model and the use. We will prepare a VAT-inclusive proposal for your project.",
+    "ctaDevis": "Request a quote",
+    "backToCatalog": "All containers",
+    "specsEyebrow": "Specifications",
+    "specsTitle": "Technical sheet",
+    "featuresEyebrow": "Features",
+    "featuresTitle": "Key points",
+    "idealEyebrow": "Uses",
+    "idealTitle": "Ideal for",
+    "notFound": "Container not found"
   },
   "terrains": {
     "eyebrow": "Land plots",

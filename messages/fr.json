@@ -5,6 +5,7 @@
   },
   "nav": {
     "maisons": "Maisons modulaires",
+    "containers": "Containers",
     "bureaux": "Bureaux professionnels",
     "piscines": "Piscines",
     "terrains": "Terrains",
@@ -45,6 +46,8 @@
     "pathMaisonsText": "Du T0 au T4 — 13 à 100 m², dès 920 € HT / m².",
     "pathBureaux": "Bureaux professionnels",
     "pathBureauxText": "Espaces de travail et sanitaires modulaires pour entreprises.",
+    "pathContainers": "Containers",
+    "pathContainersText": "Container Home, Studio et Office — dès 25 000 € TTC.",
     "pathPiscines": "Piscines",
     "pathPiscinesText": "Sofa Pool 2,90 × 2,90 m — détente haut de gamme sur terrasse ou rooftop.",
     "pathCta": "Découvrir"
@@ -454,6 +457,7 @@
     "selectPlaceholder": "Sélectionner…",
     "surMesure": "Sur mesure",
     "poolGroupLabel": "Piscine",
+    "containerGroupLabel": "Containers",
     "formMessage": "Message",
     "messagePlaceholder": "Décrivez votre projet…",
     "submitting": "Envoi en cours…",
@@ -497,6 +501,26 @@
     "specsEyebrow": "Caractéristiques",
     "specsTitle": "Fiche technique",
     "optionsLabel": "Options"
+  },
+  "containers": {
+    "eyebrow": "Collection Containers",
+    "title": "Containers Home, Studio et Office",
+    "intro": "Trois univers containers : maison 40 pieds, studios compacts ou extensibles, et bureau 40 pieds. Prix TTC, photos réelles et installation sur votre terrain.",
+    "categoryEyebrow": "Catégorie",
+    "priceTtc": "{price} € TTC",
+    "seeModel": "Voir le modèle",
+    "ctaEyebrow": "Modulia Containers",
+    "ctaTitle": "Un container prêt à poser sur votre terrain",
+    "ctaText": "Dites-nous le modèle et l'usage. Nous préparons une proposition TTC adaptée à votre projet.",
+    "ctaDevis": "Demander un devis",
+    "backToCatalog": "Tous les containers",
+    "specsEyebrow": "Caractéristiques",
+    "specsTitle": "Fiche technique",
+    "featuresEyebrow": "Équipements",
+    "featuresTitle": "Points clés",
+    "idealEyebrow": "Usages",
+    "idealTitle": "Idéal pour",
+    "notFound": "Container introuvable"
   },
   "terrains": {
     "eyebrow": "Terrains",

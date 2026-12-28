@@ -4,6 +4,7 @@ import { useState, type FormEvent } from "react";
 import { useTranslations } from "next-intl";
 import { CONTACT_EMAIL, CONTACT_PHONES, SHOWROOM } from "@/data/company";
 import { MODELS_PARTICULIERS } from "@/data/models";
+import { CONTAINER_MODELS } from "@/data/containers";
 import { submitContactRequest } from "@/lib/submit-contact";
 import { AgentAttributionBanner } from "@/components/auth/AgentAttributionBanner";
 
@@ -150,6 +151,13 @@ export function Contact() {
                 <optgroup label={t("poolGroupLabel")}>
                   <option value="SOFA POOL">SOFA POOL</option>
                   <option value="Pool House">Pool House</option>
+                </optgroup>
+                <optgroup label={t("containerGroupLabel")}>
+                  {CONTAINER_MODELS.map((model) => (
+                    <option key={model.slug} value={model.name}>
+                      {model.name}
+                    </option>
+                  ))}
                 </optgroup>
               </select>
             </label>

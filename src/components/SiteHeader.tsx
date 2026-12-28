@@ -21,6 +21,7 @@ export function SiteHeader(_props: SiteHeaderProps = {}) {
 
   const navLinks = [
     { id: "maisons", href: "/modelos", label: t("maisons") },
+    { id: "containers", href: "/containers", label: t("containers") },
     { id: "bureaux", href: "/professionnels", label: t("bureaux") },
     { id: "piscines", href: "/piscine", label: t("piscines") },
     { id: "terrains", href: "/terrains", label: t("terrains") },
