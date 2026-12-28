@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 
 const PATHWAYS = [
   { id: "maisons", href: "/modelos", titleKey: "pathMaisons", textKey: "pathMaisonsText" },
+  { id: "containers", href: "/containers", titleKey: "pathContainers", textKey: "pathContainersText" },
   { id: "bureaux", href: "/professionnels", titleKey: "pathBureaux", textKey: "pathBureauxText" },
   { id: "piscines", href: "/piscine", titleKey: "pathPiscines", textKey: "pathPiscinesText" },
 ] as const;
@@ -20,7 +21,7 @@ export async function HomePathways() {
           {t("pathTitle")}
         </h2>
 
-        <div className="mt-12 grid gap-8 sm:grid-cols-3 sm:gap-6 lg:gap-10">
+        <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4 sm:gap-6 lg:gap-10">
           {PATHWAYS.map((item, index) => (
             <Link
               key={item.id}
